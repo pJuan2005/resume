@@ -6,7 +6,7 @@ Software Engineering Student at Hung Yen University of Technology and Education.
 
 📌 Web Developer Intern Resume
 
-➡️ [View Resume PDF](https://github.com/pJuan2005/resume/blob/main/Pham_Xuan_Chuan_CV.pdf)
+[View Resume PDF](https://github.com/pJuan2005/resume/raw/main/Pham_Xuan_Chuan_CV.pdf)
 
 ## Contact
 
